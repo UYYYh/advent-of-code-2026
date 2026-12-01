@@ -1,0 +1,7 @@
+# Advent of Code asks not to publish puzzle inputs
+inputs/puzzles/
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
