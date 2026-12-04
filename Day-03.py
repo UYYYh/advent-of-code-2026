@@ -17,9 +17,6 @@ def part_a(input_str) -> int:
                     break
                 if lines[nr][nc] == '#' and lines[nr][c] == '#' and lines[r][nc] == '#':
                     count += 1
-
-
-
     return count
 
 def part_b(input_str) -> int:
