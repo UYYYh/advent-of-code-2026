@@ -9,7 +9,6 @@ class Button:
         self.effect = effect
 
     def apply(self, value) -> int:
-        print(f'{value} -> {self.effect(value)}')
         return self.effect(value)
 
 def octal(value: int) -> int:
